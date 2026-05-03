@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://5j07r3ki0iar"]
+
+[ext_resource type="Texture2D" uid="uid://driax5ocwbkak" path="res://image_list/close-circle-fill.svg" id="1_2eooc"]
+[ext_resource type="Script" path="res://image_list/thumbnail_button.gd" id="1_bvura"]
+
+[node name="ThumbnailButton" type="TextureButton"]
+offset_right = 64.0
+offset_bottom = 64.0
+size_flags_horizontal = 8
+script = ExtResource("1_bvura")
+
+[node name="CloseButton" type="TextureButton" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.765625
+anchor_right = 0.765625
+offset_left = 3.0
+offset_right = 27.0
+offset_bottom = 24.0
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("1_2eooc")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="resized" from="." to="." method="_on_resized"]
+[connection signal="pressed" from="CloseButton" to="." method="_on_close_button_pressed"]

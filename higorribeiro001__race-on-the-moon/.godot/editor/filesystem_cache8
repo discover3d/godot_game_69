@@ -1,0 +1,105 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1701835762
+icon.svg::CompressedTexture2D::3673523482427342182::1701834774::1701834780::1::::<><>::
+::res://resources/::1701835830
+::res://resources/Mini Pixel Pack 2/::1701835782
+Extras credit.txt::TextFile::-1::1638469594::0::1::::<><>::
+LICENSE.txt::TextFile::-1::1594740744::0::1::::<><>::
+::res://resources/Mini Pixel Pack 2/Cars/::1638462662
+NPC_cars (16 x 16).png::CompressedTexture2D::4830883557116730547::1638470036::1701835834::1::::<><>::
+Player_blue (16 x 16).png::CompressedTexture2D::2035859713516341687::1638462592::1701835834::1::::<><>::
+Player_green (16 x 16).png::CompressedTexture2D::2092691595672405675::1638462578::1701835834::1::::<><>::
+Player_red (16 x 16).png::CompressedTexture2D::2134771780595152376::1638462606::1701835834::1::::<><>::
+Player_yellow (16 x 16).png::CompressedTexture2D::8333542808893700243::1638462566::1701835834::1::::<><>::
+Police (16 x 16).png::CompressedTexture2D::8241882595401593005::1638463022::1701835834::1::::<><>::
+::res://resources/Mini Pixel Pack 2/Levels/::1638460738
+Desert_details (16 x 16).png::CompressedTexture2D::9000139780056962026::1638460714::1701835834::1::::<><>::
+Desert_gas_station (128 x 304).png::CompressedTexture2D::5369153377477491694::1638460698::1701835834::1::::<><>::
+Desert_road (64 x 64).png::CompressedTexture2D::4535584885936497591::1638460738::1701835834::1::::<><>::
+Highway_gas_station (176 x 352).png::CompressedTexture2D::2740717775066107804::1638460276::1701835834::1::::<><>::
+Highway_road (96 x 64).png::CompressedTexture2D::7651558674478358401::1638460392::1701835834::1::::<><>::
+Highway_water_animation (16 x 16).png::CompressedTexture2D::6296395782691040397::1638460356::1701835834::1::::<><>::
+Highway_water_color (16 x 16).png::CompressedTexture2D::4483886604141512964::1638460314::1701835834::1::::<><>::
+Summer_details (16 x 16).png::CompressedTexture2D::4301761110100249869::1638460034::1701835834::1::::<><>::
+Summer_gas_station (128 x 304).png::CompressedTexture2D::5890939318410422864::1638460000::1701835834::1::::<><>::
+Summer_road (64 x 64).png::CompressedTexture2D::3319946602131704902::1638460074::1701835834::1::::<><>::
+Winter_details (16 x 16).png::CompressedTexture2D::8945681744564010629::1638460140::1701835834::1::::<><>::
+Winter_gas_station (128 x 304).png::CompressedTexture2D::5952217296185388189::1638460110::1701835834::1::::<><>::
+Winter_road (64 x 64).png::CompressedTexture2D::9069980852340308032::1638460154::1701835834::1::::<><>::
+::res://resources/Mini Pixel Pack 2/Player sprite icons/::1638462882
+Carrot (32 x 32).png::CompressedTexture2D::8857575222198434919::1638462812::1701835834::1::::<><>::
+Cherry (32 x 32).png::CompressedTexture2D::3954271973414708252::1638462784::1701835834::1::::<><>::
+Cop (32 x 32).png::CompressedTexture2D::7004336466095759810::1638462840::1701835834::1::::<><>::
+Lemon (32 x 32).png::CompressedTexture2D::5716716787266685973::1638462826::1701835834::1::::<><>::
+Slime (32 x 32).png::CompressedTexture2D::2413034999333067035::1638462798::1701835834::1::::<><>::
+::res://resources/Mini Pixel Pack 2/Props/::1638461564
+Misc_props (16 x 16).png::CompressedTexture2D::7873268621238985779::1638468610::1701835834::1::::<><>::
+Road_markings (16 x 16).png::CompressedTexture2D::6662264074954015757::1638461220::1701835834::1::::<><>::
+::res://resources/Mini Pixel Pack 2/UI/::1638471532
+Damage_indicator (8 x 8).png::CompressedTexture2D::8498041568652900990::1638461682::1701835834::1::::<><>::
+Fuel_bar (16 x 56).png::CompressedTexture2D::1284313751514594021::1638461652::1701835834::1::::<><>::
+Main_UI (32 x 176).png::CompressedTexture2D::2530514774887882251::1638461608::1701835834::1::::<><>::
+Player_arrow_indicator (8 x 8).png::CompressedTexture2D::2770192624175988556::1638471576::1701835834::1::::<><>::
+Race_progress (8 x 8).png::CompressedTexture2D::4793611913853518406::1638468376::1701835834::1::::<><>::
+Speed_indicator_numbers (8 x 8).png::CompressedTexture2D::4664865121541311624::1638461710::1701835834::1::::<><>::
+::res://resources/Mini Pixel Pack 3/::1701835775
+LICENSE.txt::TextFile::-1::1594740744::0::1::::<><>::
+Space_BG (2 frames) (64 x 64).png::CompressedTexture2D::8652930488278956160::1641908818::1701835834::1::::<><>::
+::res://resources/Mini Pixel Pack 3/Effects/::1641907542
+Explosion (16 x 16).png::CompressedTexture2D::7488427666054583099::1641907518::1701835834::1::::<><>::
+Sparkle (16 x 16).png::CompressedTexture2D::4407678887414387614::1641907542::1701835834::1::::<><>::
+::res://resources/Mini Pixel Pack 3/Enemies/::1641907916
+Alan (16 x 16).png::CompressedTexture2D::5841176556679081795::1641907666::1701835834::1::::<><>::
+Bon_Bon (16 x 16).png::CompressedTexture2D::4493261886567392610::1641907630::1701835834::1::::<><>::
+Lips (16 x 16).png::CompressedTexture2D::3075232230025451478::1641907648::1701835834::1::::<><>::
+::res://resources/Mini Pixel Pack 3/Items/::1641907958
+Circle_+_Square_+_Missile_pick-ups (16 x 16).png::CompressedTexture2D::7125897021138276060::1641907902::1701835834::1::::<><>::
+Power_item (16 x 16).png::CompressedTexture2D::2038927367572022248::1641907958::1701835834::1::::<><>::
+::res://resources/Mini Pixel Pack 3/Player ship/::1641908114
+Boosters (16 x 16).png::CompressedTexture2D::6779336972376405913::1641908102::1701835834::1::::<><>::
+Boosters_left (16 x 16).png::CompressedTexture2D::4444762547461580889::1641908090::1701835834::1::::<><>::
+Boosters_right (16 x 16).png::CompressedTexture2D::5663659551478732170::1641908114::1701835834::1::::<><>::
+Player_ship (16 x 16).png::CompressedTexture2D::7722498010948331807::1641908018::1701835834::1::::<><>::
+::res://resources/Mini Pixel Pack 3/Projectiles/::1641908446
+Enemy_projectile (16 x 16).png::CompressedTexture2D::5012509323287576167::1641908202::1701835834::1::::<><>::
+Player_beam (16 x 16).png::CompressedTexture2D::5704321461741391619::1641908254::1701835834::1::::<><>::
+Player_charged_beam (16 x 16).png::CompressedTexture2D::2380901095640538886::1641908272::1701835834::1::::<><>::
+Player_charged_donut_shot (16 x 16).png::CompressedTexture2D::2644082329809933214::1641908330::1701835834::1::::<><>::
+Player_charged_square_shot (16 x 16).png::CompressedTexture2D::278865304661517092::1641908388::1701835834::1::::<><>::
+Player_donut_shot (16 x 16).png::CompressedTexture2D::3572097683768400657::1641908318::1701835834::1::::<><>::
+Player_missile_shots (16 x 16).png::CompressedTexture2D::4752289477711702577::1641908446::1701835834::1::::<><>::
+Player_square_shot (16 x 16).png::CompressedTexture2D::5133867770729463297::1641908366::1701835834::1::::<><>::
+::res://resources/Mini Pixel Pack 3/UI objects/::1641908766
+GAME_OVER (72 x 8).png::CompressedTexture2D::9092338501336961360::1641908766::1701835834::1::::<><>::
+Item_held_box (16 x 16).png::CompressedTexture2D::7236009786868537887::1641908654::1701835834::1::::<><>::
+Number_font (8 x 8).png::CompressedTexture2D::7542208759184941932::1641908698::1701835834::1::::<><>::
+Player_life_icon (16 x 16).png::CompressedTexture2D::7038989736242471886::1641908672::1701835834::1::::<><>::
+Power_+_charge_bars (full + empty) (32 x 16).png::CompressedTexture2D::6385183021122395984::1641908596::1701835834::1::::<><>::
+START (48 x 8).png::CompressedTexture2D::8361068567870475236::1641908730::1701835834::1::::<><>::
+::res://resources/SNES Mario Circuit 3/::1701835388
+course.dae::::-1::0::0::0::::<><>::
+course_fix.dae::::-1::0::0::0::::<><>::
+dokan_grad.png::CompressedTexture2D::1632979676508184159::1588293390::1701835834::1::::<><>::
+dokan_grad_fix.png::CompressedTexture2D::5742128116365839105::1588293520::1701835834::1::::<><>::
+dokan_sfc.dae::::-1::0::0::0::::<><>::
+dokan_sfc_fix.dae::::-1::0::0::0::::<><>::
+D_road5_00.png::CompressedTexture2D::7357227043379771566::1588293344::1701835834::1::::<><>::
+map.dae::::-1::0::0::0::::<><>::
+m_check.png::CompressedTexture2D::6752928493122794249::1588293344::1701835834::1::::<><>::
+m_color_block.png::CompressedTexture2D::3627556229305025027::1588293346::1701835834::1::::<><>::
+m_color_block_top.png::CompressedTexture2D::3610618689349966589::1588293350::1701835834::1::::<><>::
+m_enseki.png::CompressedTexture2D::8067873818750216971::1588293356::1701835834::1::::<><>::
+m_gate.png::CompressedTexture2D::4752685858847972422::1588293356::1701835834::1::::<><>::
+m_grass.png::CompressedTexture2D::7542481303436513024::1588293358::1701835834::1::::<><>::
+m_oil.png::CompressedTexture2D::4255082841955946278::1588293408::1701835834::1::::<><>::
+m_road_dark1024.png::CompressedTexture2D::4606415829698012143::1588293358::1701835834::1::::<><>::
+m_road_light1024.png::CompressedTexture2D::1862786711734663229::1588293364::1701835834::1::::<><>::
+m_suna.png::CompressedTexture2D::5247677494247594153::1588293364::1701835834::1::::<><>::
+m_tree2.png::CompressedTexture2D::7451702822572844935::1588293366::1701835834::1::::<><>::
+m_VR.png::CompressedTexture2D::7773183452460109713::1588293418::1701835834::1::::<><>::
+oilSFC.dae::::-1::0::0::0::::<><>::
+osf_kumo3.png::CompressedTexture2D::1249040733954752972::1588293420::1701835834::1::::<><>::
+shadow.png::CompressedTexture2D::7650036546965529621::1588293368::1701835834::1::::<><>::
+vrcorn.dae::::-1::0::0::0::::<><>::
+::res://scenes/::1701834817
+::res://scripts/::1701834799

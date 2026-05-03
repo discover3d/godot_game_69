@@ -1,0 +1,45 @@
+name = 'GDUImage関連'
+
+[todo.TAN1pF4jP080lMY2r4ckUH7eYQswxM0Y]
+name = '画像の拡大率・位置などを各々保持するようにする'
+color = 0xff8bc34a
+detail = ''
+created_at = 2023-06-14 18:41:42.345682+09:00
+updated_at = 2023-06-14 18:41:42.345682+09:00
+
+[todo.ErRP1dSh4XHOp19J4UvXuSDSNmsxFCBS]
+name = 'フィルタ(linear,nearest)の切り替え'
+color = 0xff8bc34a
+detail = ''
+created_at = 2023-06-15 22:40:58.320801+09:00
+updated_at = 2023-06-15 22:40:58.320801+09:00
+
+[doing]
+
+[done.FpzqfGlkT3nyc0cN7c1YdF4SWdWxCOgr]
+name = '不要な画像、ノードを削除する'
+color = 0xff8bc34a
+detail = ''
+created_at = 2023-06-17 13:14:46.701524+09:00
+updated_at = 2023-06-17 13:26:46.902759+09:00
+
+[done.lBJhu2EV78RXJz94ji5LvYyVpyjq9mOw]
+name = 'サムネイルのハッシュ値を保存し、異なっていたら更新させる'
+color = 0xff8bc34a
+detail = ''
+created_at = 2023-06-17 13:21:10.173743+09:00
+updated_at = 2023-06-17 14:56:10.448560+09:00
+
+[done.Y9UFNuq8wWnDbxmnZmP9jhL3FtewjlC8]
+name = 'ファイルパスの扱い周りを整理する'
+color = 0xff8bc34a
+detail = ''
+created_at = 2023-06-18 12:09:01.082703+09:00
+updated_at = 2023-06-22 20:01:49.760494+09:00
+
+[done.0j3VHeBqGabisPot0LL67Ee289MtbabZ]
+name = '画像を閉じられるようにする'
+color = 0xff8bc34a
+detail = ''
+created_at = 2023-06-14 18:40:02.743777+09:00
+updated_at = 2023-06-22 20:39:38.642402+09:00

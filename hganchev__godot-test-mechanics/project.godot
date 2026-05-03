@@ -1,0 +1,33 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="First_GameMechanics"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.1", "C#", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Game="*res://global/Game.cs"
+Utils="*res://global/Utils.cs"
+
+[dotnet]
+
+project/assembly_name="First_GameMechanics"
+
+[editor]
+
+movie_writer/movie_file="E:/MyProjects/Projects/Godot/Godot-Test-Mechanics/movie/movie_file"
+
+[rendering]
+
+renderer/rendering_method="mobile"

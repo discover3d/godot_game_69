@@ -1,0 +1,200 @@
+[gd_scene load_steps=18 format=3 uid="uid://brfu3wmu2uu2n"]
+
+[ext_resource type="Script" path="res://main.gd" id="1_gn26k"]
+[ext_resource type="Texture2D" uid="uid://pqpcrlaw6rd4" path="res://toolbar/icons/folder_open.svg" id="2_lhw4o"]
+[ext_resource type="Texture2D" uid="uid://boit28sdeadc7" path="res://toolbar/icons/folder_open-hover.svg" id="3_ke7nh"]
+[ext_resource type="Script" path="res://toolbar/file_selector/file_menu.gd" id="4_wi4x0"]
+[ext_resource type="Script" path="res://toolbar/file_selector/recent_files.gd" id="5_cobes"]
+[ext_resource type="Texture2D" uid="uid://bo6wadxii8tkd" path="res://toolbar/icons/zoom_in.svg" id="7_cr13j"]
+[ext_resource type="Texture2D" uid="uid://cnuc28rrf3id2" path="res://toolbar/icons/zoom_in-hover.svg" id="8_sn1vk"]
+[ext_resource type="Texture2D" uid="uid://b1beijhekm1vg" path="res://toolbar/icons/zoom_out.svg" id="9_ch3ar"]
+[ext_resource type="Texture2D" uid="uid://vua4dn41468v" path="res://toolbar/icons/zoom_out-hover.svg" id="10_tppj7"]
+[ext_resource type="Texture2D" uid="uid://w0qs5g2v2lqo" path="res://toolbar/icons/original.svg" id="11_1vk57"]
+[ext_resource type="Texture2D" uid="uid://dtsp52a6rp0my" path="res://toolbar/icons/original-hover.svg" id="12_3o668"]
+[ext_resource type="Script" path="res://toolbar/fit_or_original_button.gd" id="13_ixddv"]
+[ext_resource type="Script" path="res://image_view.gd" id="13_pd2kn"]
+[ext_resource type="Script" path="res://image_list/image_list.gd" id="16_653w0"]
+
+[sub_resource type="Theme" id="Theme_wv0s4"]
+
+[sub_resource type="InputEventKey" id="InputEventKey_fs488"]
+pressed = true
+
+[sub_resource type="Shortcut" id="Shortcut_n51ol"]
+events = [SubResource("InputEventKey_fs488")]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gn26k")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="ToolBar" type="PanelContainer" parent="VBoxContainer"]
+z_index = 1
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/ToolBar"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Filename" type="Label" parent="VBoxContainer/ToolBar/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 12
+vertical_alignment = 1
+text_overrun_behavior = 1
+max_lines_visible = 1
+
+[node name="File" type="TextureButton" parent="VBoxContainer/ToolBar/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme = SubResource("Theme_wv0s4")
+shortcut = SubResource("Shortcut_n51ol")
+texture_normal = ExtResource("2_lhw4o")
+texture_hover = ExtResource("3_ke7nh")
+script = ExtResource("4_wi4x0")
+
+[node name="PopupMenu" type="PopupMenu" parent="VBoxContainer/ToolBar/HBoxContainer/File"]
+item_count = 3
+item_0/text = "Open File"
+item_0/id = 0
+item_1/text = "Open Folder"
+item_1/id = 1
+item_2/text = "Open Recent"
+item_2/id = 2
+
+[node name="FileDialog" type="FileDialog" parent="VBoxContainer/ToolBar/HBoxContainer/File/PopupMenu"]
+title = "Open File(s)"
+size = Vector2i(335, 162)
+ok_button_text = "Open"
+file_mode = 1
+access = 2
+filters = PackedStringArray("*.bmp, *.jpeg, *.jpg, *.png, *.svg, *.webp ; Supported Images")
+
+[node name="FolderDialog" type="FileDialog" parent="VBoxContainer/ToolBar/HBoxContainer/File/PopupMenu"]
+title = "Open a Directory"
+size = Vector2i(392, 162)
+ok_button_text = "Select Current Folder"
+file_mode = 2
+access = 2
+
+[node name="RecentFilesDialog" type="ConfirmationDialog" parent="VBoxContainer/ToolBar/HBoxContainer/File/PopupMenu"]
+title = "Recent files"
+ok_button_text = "Open"
+script = ExtResource("5_cobes")
+
+[node name="ItemList" type="ItemList" parent="VBoxContainer/ToolBar/HBoxContainer/File/PopupMenu/RecentFilesDialog"]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 192.0
+offset_bottom = 51.0
+select_mode = 1
+text_overrun_behavior = 1
+
+[node name="ZoomIn" type="TextureButton" parent="VBoxContainer/ToolBar/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 0
+texture_normal = ExtResource("7_cr13j")
+texture_hover = ExtResource("8_sn1vk")
+stretch_mode = 5
+
+[node name="ZoomOut" type="TextureButton" parent="VBoxContainer/ToolBar/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 0
+texture_normal = ExtResource("9_ch3ar")
+texture_hover = ExtResource("10_tppj7")
+stretch_mode = 5
+
+[node name="FitOrOriginal" type="TextureButton" parent="VBoxContainer/ToolBar/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 0
+toggle_mode = true
+texture_normal = ExtResource("11_1vk57")
+texture_hover = ExtResource("12_3o668")
+stretch_mode = 5
+script = ExtResource("13_ixddv")
+
+[node name="ExpansionRatio" type="Label" parent="VBoxContainer/ToolBar/HBoxContainer"]
+custom_minimum_size = Vector2(48, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "x %"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="VBoxContainer/ToolBar/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ImageView" type="Control" parent="VBoxContainer"]
+texture_filter = 2
+layout_mode = 2
+size_flags_vertical = 3
+script = ExtResource("13_pd2kn")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Control" type="Control" parent="VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="ImageList" type="PanelContainer" parent="VBoxContainer2"]
+visible = false
+z_index = 1
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+script = ExtResource("16_653w0")
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer2/ImageList"]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer2/ImageList/MarginContainer"]
+layout_mode = 2
+mouse_filter = 0
+mouse_force_pass_scroll_events = false
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer2/ImageList/MarginContainer/ScrollContainer"]
+texture_filter = 2
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[connection signal="resized" from="." to="." method="_on_resized"]
+[connection signal="pressed" from="VBoxContainer/ToolBar/HBoxContainer/File" to="VBoxContainer/ToolBar/HBoxContainer/File" method="_on_pressed"]
+[connection signal="index_pressed" from="VBoxContainer/ToolBar/HBoxContainer/File/PopupMenu" to="VBoxContainer/ToolBar/HBoxContainer/File" method="_on_popup_menu_index_pressed"]
+[connection signal="files_selected" from="VBoxContainer/ToolBar/HBoxContainer/File/PopupMenu/FileDialog" to="VBoxContainer/ToolBar/HBoxContainer/File" method="_on_files_selected"]
+[connection signal="dir_selected" from="VBoxContainer/ToolBar/HBoxContainer/File/PopupMenu/FolderDialog" to="VBoxContainer/ToolBar/HBoxContainer/File" method="_on_dir_selected"]
+[connection signal="confirmed" from="VBoxContainer/ToolBar/HBoxContainer/File/PopupMenu/RecentFilesDialog" to="VBoxContainer/ToolBar/HBoxContainer/File/PopupMenu/RecentFilesDialog" method="_on_confirmed"]
+[connection signal="files_selected" from="VBoxContainer/ToolBar/HBoxContainer/File/PopupMenu/RecentFilesDialog" to="VBoxContainer/ToolBar/HBoxContainer/File" method="_on_files_selected"]
+[connection signal="pressed" from="VBoxContainer/ToolBar/HBoxContainer/ZoomIn" to="VBoxContainer/ImageView" method="_on_zoom_in_pressed"]
+[connection signal="pressed" from="VBoxContainer/ToolBar/HBoxContainer/ZoomOut" to="VBoxContainer/ImageView" method="_on_zoom_out_pressed"]
+[connection signal="toggled" from="VBoxContainer/ToolBar/HBoxContainer/FitOrOriginal" to="VBoxContainer/ToolBar/HBoxContainer/FitOrOriginal" method="_on_toggled"]
+[connection signal="toggled" from="VBoxContainer/ToolBar/HBoxContainer/FitOrOriginal" to="VBoxContainer/ImageView" method="_on_fit_or_original_toggled"]
+[connection signal="resized" from="VBoxContainer/ImageView" to="VBoxContainer/ImageView" method="_on_resized"]

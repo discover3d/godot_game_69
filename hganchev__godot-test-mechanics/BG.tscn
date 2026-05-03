@@ -1,0 +1,47 @@
+[gd_scene load_steps=4 format=3 uid="uid://dusejmf56y7rm"]
+
+[ext_resource type="Texture2D" uid="uid://briw21wd5b48n" path="res://assets/Sunny-land-files/Sunny-land-files/Graphical Assets/environment/Background/back.png" id="1_fm2wi"]
+[ext_resource type="Script" path="res://BG.cs" id="1_m7mot"]
+[ext_resource type="Texture2D" uid="uid://ctdcwytsswxfs" path="res://assets/Sunny-land-files/Sunny-land-files/Graphical Assets/environment/Background/middle.png" id="2_ilcpf"]
+
+[node name="BG" type="ParallaxBackground"]
+script = ExtResource("1_m7mot")
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(1145, 0)
+
+[node name="Back" type="Sprite2D" parent="ParallaxLayer"]
+position = Vector2(577, 328)
+scale = Vector2(2.99342, 2.66535)
+texture = ExtResource("1_fm2wi")
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(1200, 0)
+
+[node name="Middle" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(266, 470)
+texture = ExtResource("2_ilcpf")
+
+[node name="Middle2" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(90, 471)
+texture = ExtResource("2_ilcpf")
+
+[node name="Middle3" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(615, 470)
+texture = ExtResource("2_ilcpf")
+
+[node name="Middle4" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(441, 470)
+texture = ExtResource("2_ilcpf")
+
+[node name="Middle5" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(965, 470)
+texture = ExtResource("2_ilcpf")
+
+[node name="Middle6" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(791, 470)
+texture = ExtResource("2_ilcpf")
+
+[node name="Middle7" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(1137, 470)
+texture = ExtResource("2_ilcpf")

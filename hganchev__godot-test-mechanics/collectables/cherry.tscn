@@ -1,0 +1,57 @@
+[gd_scene load_steps=11 format=3 uid="uid://c5loxv72m2m2u"]
+
+[ext_resource type="Texture2D" uid="uid://giemmm8xa6fm" path="res://assets/Sunny-land-files/Sunny-land-files/Graphical Assets/sprites/cherry/cherry-1.png" id="1_rj4t4"]
+[ext_resource type="Script" path="res://collectables/cherry.cs" id="1_xg11l"]
+[ext_resource type="Texture2D" uid="uid://bocndujqmm6tf" path="res://assets/Sunny-land-files/Sunny-land-files/Graphical Assets/sprites/cherry/cherry-2.png" id="2_pbber"]
+[ext_resource type="Texture2D" uid="uid://c8w01xac7wtuq" path="res://assets/Sunny-land-files/Sunny-land-files/Graphical Assets/sprites/cherry/cherry-3.png" id="3_j0tpt"]
+[ext_resource type="Texture2D" uid="uid://cs7v12smfx4y6" path="res://assets/Sunny-land-files/Sunny-land-files/Graphical Assets/sprites/cherry/cherry-4.png" id="4_at2tr"]
+[ext_resource type="Texture2D" uid="uid://byl2m15cu4nyv" path="res://assets/Sunny-land-files/Sunny-land-files/Graphical Assets/sprites/cherry/cherry-5.png" id="5_4ajpp"]
+[ext_resource type="Texture2D" uid="uid://2b7gryrvixaf" path="res://assets/Sunny-land-files/Sunny-land-files/Graphical Assets/sprites/cherry/cherry-6.png" id="6_iq3g7"]
+[ext_resource type="Texture2D" uid="uid://cv6vwxg1fgb58" path="res://assets/Sunny-land-files/Sunny-land-files/Graphical Assets/sprites/cherry/cherry-7.png" id="7_be571"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2jtgu"]
+radius = 8.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m7gku"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_rj4t4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_pbber")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_j0tpt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_at2tr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_4ajpp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_iq3g7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_be571")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[node name="cherry" type="Area2D"]
+script = ExtResource("1_xg11l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2, 0)
+shape = SubResource("CircleShape2D_2jtgu")
+metadata/_edit_lock_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_m7gku")
+animation = &"Idle"
+metadata/_edit_lock_ = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
